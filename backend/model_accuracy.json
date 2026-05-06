@@ -1,0 +1,110 @@
+{
+  "recipe_generation": {
+    "total_requests": 17,
+    "successful_generations": 16,
+    "avg_confidence": 85.05882352941177,
+    "recent_scores": [
+      85.0,
+      87.0,
+      83.0,
+      86.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0,
+      85.0
+    ]
+  },
+  "health_analysis": {
+    "total_requests": 15,
+    "successful_analyses": 15,
+    "avg_confidence": 80.1,
+    "recent_scores": [
+      80.0,
+      81.0,
+      80.5,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ]
+  },
+  "shopping_comparison": {
+    "total_requests": 13,
+    "successful_comparisons": 13,
+    "avg_confidence": 75.0,
+    "recent_scores": [
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0,
+      75.0
+    ]
+  },
+  "intent_classification": {
+    "total_requests": 29,
+    "correct_classifications": 28,
+    "avg_confidence": 90.0,
+    "recent_scores": [
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0
+    ]
+  },
+  "bill_parsing": {
+    "total_requests": 22,
+    "successful_parses": 1,
+    "avg_ocr_confidence": 90.04999999999998,
+    "avg_items_extracted": 3.0
+  }
+}
